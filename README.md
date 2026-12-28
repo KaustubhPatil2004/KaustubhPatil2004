@@ -1,75 +1,92 @@
-# 👋 Hi, I'm **Kaustubh Patil**
+<div align="center">
 
-[![MasterHead](https://raw.githubusercontent.com/JokeDevil/JokeDevil/master/code.gif)](https://camo.githubusercontent.com/3b36acef17b4609173b8168bc873ba4cde444299f6c8ff291661430cd8384cd3/68747470733a2f2f312e62702e626c6f6773706f742e636f6d2f2d37413457796e774c734d772f58624270435847386648492f41414141414141414d74342f754f613162704c736b5967727747626c6c6853753253446a5f4d69673853584a51434c63424741735948512f73313630302f323030305f36303070782e676966)
+<img width="100%" alt="Kaustubh Patil" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Kaustubh%20Patil&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20%E2%80%A2%20DevOps%20%E2%80%A2%20Automation&descAlignY=58" />
 
-<h3 align="center">Backend & Software Developer | Java • Spring Boot • DSA • Microservices</h3>
+<img alt="What I do" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=640&lines=Java+%2B+Spring+Boot+backend+developer;Building+CI%2FCD+pipelines+in+Azure+DevOps;Streaming+live+logs+with+Redis+%2B+SSE;500%2B+LeetCode+problems+solved" />
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=KaustubhPatil2004&label=Profile%20views&color=0e75b6&style=flat" alt="KaustubhPatil" />
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/kaustubh-patil-9100a33a2)
+[![LeetCode](https://img.shields.io/badge/LeetCode-500%2B_solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/Kaustubh_Pramod_Patil/)
+[![Email](https://img.shields.io/badge/Email-Say_hello-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kaustubhpatil8090@gmail.com)
+[![Certificates](https://img.shields.io/badge/Certificates-View-2EA44F?style=for-the-badge)](https://drive.google.com/drive/folders/1g5IIczxDaCE-bwDrv_3l2AnzDDhOOSGp)
 
----
+<img alt="Profile views" src="https://komarev.com/ghpvc/?username=KaustubhPatil2004&label=Profile+views&color=0e75b6&style=flat" />
 
-## 👨‍💻 About Me
-
-* 🎓 Computer Engineering student with a strong foundation in backend development
-* 🌱 Currently learning **DSA (C++ & Java)** and **System Design basics**
-* ⚙️ Experienced in **Spring Boot, REST APIs, and Microservices architecture**
-* 🚀 Passionate about building scalable, clean, and efficient backend systems
-* 💡 Continuously improving through hands-on projects and problem-solving
+</div>
 
 ---
 
-## 🔗 Profiles & Work
+## 👨‍💻 `whoami`
 
-* 💼 **LinkedIn:** [https://www.linkedin.com/](https://www.linkedin.com/)
-* 💻 **GitHub:** [https://github.com/KaustubhPatil2004](https://github.com/KaustubhPatil2004)
+```java
+public class Kaustubh implements BackendDeveloper, DevOpsEngineer {
+    String education  = "B.E. Computer Engineering, NMIET (2027) | CGPA 9.0";
+    String internship = "DevOps & Automation, Bajaj Finserv Health (May - Dec 2026)";
+    String[] loves    = {"Microservices", "Automation", "Problem solving"};
+    String community  = "Department Representative, 10+ technical workshops";
+}
+```
 
----
+## 💼 Experience
 
-## 💬 Ask Me About
+### Bajaj Finserv Health · DevOps and Automation
+- ☕ Built a Spring Boot service that computes Salesforce Apex code coverage, exposed behind an API gateway
+- 📡 Engineered live workflow log streaming with Redis Pub/Sub and Server-Sent Events
+- 🚦 Implemented Azure DevOps CI/CD with approval gates across UAT and Production
+- 💾 Automated scheduled Salesforce metadata backup and back-sync pipelines
 
-* Java & Spring Boot
-* REST APIs & Backend Architecture
-* DSA & Problem Solving
-* Database Design (PostgreSQL / SQL)
+**How the live log streaming flows**
 
----
+```mermaid
+flowchart LR
+    A[⚙️ Workflow run] -->|publish| B[(Redis Pub/Sub)]
+    B -->|subscribe| C[☕ Backend]
+    C -->|SSE| D[🖥️ Live log view]
+```
 
-## 📫 Reach Me At
+### Infosys Springboard · Machine Learning Intern
+Preprocessed healthcare data and built KNN and Random Forest prediction models.
 
-📧[kaustubhpatil8090@gmail.com](mailto:kaustubhpatil8090@gmail.com)
+## 🚀 Featured Projects
 
----
+| Project | What it does | Stack |
+|---|---|---|
+| 💇 [**Salon Booking Microservices**](https://github.com/KaustubhPatil2004/SalonMicroservicesProject) | User, salon, appointment and payment services with JWT security | Java, Spring Boot, MySQL |
+| 🛡️ [**Insurance Claim Microservices**](https://github.com/KaustubhPatil2004/InsuranceclaimMicroservice) | Layered backend for claim data and workflows | Spring Boot, JPA, MySQL |
+| 🩺 [**AI Patient Follow-up**](https://github.com/KaustubhPatil2004/Telemedicine_Project_Machine_learning) | Random Forest + NLP prediction served through Flask | Python, Flask |
 
-## 🌐 Connect With Me
+## 🛠️ Tech Stack
 
-<p align="left">
-<a href="https://www.linkedin.com/" target="_blank">
-  <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" />
-</a>
-</p>
+<div align="center">
 
----
+<img alt="Languages and backend" src="https://skillicons.dev/icons?i=java,python,cpp,ts,go,spring,nextjs,flask,hibernate,maven&perline=10" />
 
-## 🛠️ Languages & Tools
+<img alt="DevOps and data" src="https://skillicons.dev/icons?i=azure,docker,jenkins,linux,git,redis,postgres,mysql,mongodb,github&perline=10" />
 
-<p align="left">
-  <a href="https://www.java.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" height="40"/></a>
-  <a href="https://spring.io/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" width="40" height="40"/></a>
-  <a href="https://www.python.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40"/></a>
-  <a href="https://www.postgresql.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="40" height="40"/></a>
-  <a href="https://www.linux.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="40" height="40"/></a>
-  <a href="https://git-scm.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="40" height="40"/></a>
-</p>
----
+</div>
 
-### 🚀 Quote I Believe In
+## 📊 Coding Activity
 
-> *"Consistency beats talent when talent doesn’t work consistently."*
->
-> <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
+<div align="center">
+
+<img alt="LeetCode stats" src="https://leetcard.jacoblin.cool/Kaustubh_Pramod_Patil?theme=dark&font=Fira%20Code&ext=heatmap" />
+
+<img alt="GitHub streak" src="https://streak-stats.demolab.com?user=KaustubhPatil2004&theme=tokyonight&hide_border=true" />
+
+<img width="100%" alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=KaustubhPatil2004&theme=tokyo-night&hide_border=true&area=true" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KaustubhPatil2004/KaustubhPatil2004/output/snake-dark.svg" />
+  <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/KaustubhPatil2004/KaustubhPatil2004/output/snake.svg" />
 </picture>
+
+</div>
+
+---
+
+<div align="center">
+
+**💬 Ask me about** Spring Boot · REST APIs · CI/CD · Database design · DSA
+
+<img width="100%" alt="footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" />
+
+</div>
